@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅行博客 - 探索世界</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>旅行博客</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="articles.html">文章列表</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>探索未知的世界</h2>
+            <p>每一次旅行都是一次新的冒险，让我们一起发现世界的美好</p>
+            <a href="articles.html" class="cta-button">开始探索</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800" alt="自然风光">
+        </div>
+    </section>
+
+    <!-- 精选文章 -->
+    <section class="featured">
+        <div class="container">
+            <h2 class="section-title">精选文章</h2>
+            <div class="featured-grid">
+                <article class="featured-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400" alt="瑞士阿尔卑斯山">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">欧洲</span>
+                        <h3>瑞士阿尔卑斯山之旅</h3>
+                        <p>体验壮丽的雪山美景和清新的空气，感受大自然的鬼斧神工...</p>
+                        <a href="article-detail.html?id=1" class="read-more">阅读更多</a>
+                    </div>
+                </article>
+
+                <article class="featured-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=400" alt="巴厘岛">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">亚洲</span>
+                        <h3>巴厘岛度假指南</h3>
+                        <p>探索热带天堂，享受阳光、沙滩和独特的文化体验...</p>
+                        <a href="article-detail.html?id=2" class="read-more">阅读更多</a>
+                    </div>
+                </article>
+
+                <article class="featured-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=400" alt="日本京都">
+                    </div>
+                    <div class="card-content">
+                        <span class="category">亚洲</span>
+                        <h3>京都古韵之旅</h3>
+                        <p>漫步在千年古都，感受传统与现代的完美融合...</p>
+                        <a href="article-detail.html?id=3" class="read-more">阅读更多</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 快速导航 -->
+    <section class="quick-nav">
+        <div class="container">
+            <h2 class="section-title">按地区探索</h2>
+            <div class="nav-grid">
+                <a href="articles.html?category=asia" class="nav-item">
+                    <span>亚洲</span>
+                    <small>12篇文章</small>
+                </a>
+                <a href="articles.html?category=europe" class="nav-item">
+                    <span>欧洲</span>
+                    <small>8篇文章</small>
+                </a>
+                <a href="articles.html?category=americas" class="nav-item">
+                    <span>美洲</span>
+                    <small>6篇文章</small>
+                </a>
+                <a href="articles.html?category=oceania" class="nav-item">
+                    <span>大洋洲</span>
+                    <small>4篇文章</small>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>旅行博客</h3>
+                    <p>分享旅行故事，探索世界美景</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="articles.html">文章列表</a></li>
+                        <li><a href="#about">关于我们</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <p>邮箱: hello@travelblog.com</p>
+                    <p>电话: +86 123 4567 8900</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 旅行博客. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
